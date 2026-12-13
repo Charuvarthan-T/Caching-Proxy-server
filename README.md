@@ -1,2 +1,1 @@
-# Caching-Proxy-server
-A proxy server with caching and conditional GET support for efficient web communication. Features include request validation, MD5-based caching, and Last-Modified header handling to minimize redundant server requests and improve performance.
+An HTTP proxy server featuring cache management and conditional GET support for efficient web communication. Implements request validation, MD5-based cache key generation, and HTTP cache revalidation using Last-Modified and If-Modified-Since headers to reduce redundant data transfers, bandwidth consumption, and response latency.
